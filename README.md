@@ -2,7 +2,7 @@
 
 A lightweight System Development / Ops tool that automatically watches application logs, detects common production issues, creates structured alerts/tickets, and offers simple auto-remediation scripts.
 
-**Built for System Development Engineer roles** – demonstrates:
+**This project demonstrates:**
 - Production troubleshooting & diagnosis
 - Building operational tools & automations
 - Java + Python + Shell
@@ -19,8 +19,7 @@ A lightweight System Development / Ops tool that automatically watches applicati
 - **Issue Classifier**: Categorizes issues and assigns severity
 - **Alert Generator**: Creates structured JSON alerts + human-readable summary
 - **Remediation Scripts** (Python + Bash): Common fixes (restart service, clear cache, rotate logs, free disk space)
-- **Simple Dashboard metrics** (Prometheus-friendly endpoint)
-- **CI/CD ready** GitHub Actions workflow
+- **Simple Dashboard metrics** (Prometheus-friendly endpoint) 
 - **Docker support** for easy local & server deployment
 
 ---
@@ -44,8 +43,6 @@ prod-issue-triage-tool/
 │   └── tail_and_alert.sh               # Simple bash alternative
 ├── monitoring/
 │   └── prometheus.yml                  # Example scrape config
-├── .github/workflows/
-│   └── ci.yml                          # Build & test pipeline
 ├── Dockerfile
 ├── docker-compose.yml
 ├── pom.xml                             # Maven build
@@ -117,7 +114,7 @@ docker-compose up --build
 
 ---
 
-## Deployment Notes (for interviews / real use)
+## Deployment Notes
 
 - Can be deployed on any Linux EC2 / on-prem server
 - Point it at real application logs
@@ -128,7 +125,7 @@ docker-compose up --build
 
 ---
 
-## Future Improvements (good talking points)
+## Future Improvements
 
 - Machine learning / generative AI for smarter root-cause suggestions
 - Integration with Amazon EventBridge / SNS
@@ -137,10 +134,3 @@ docker-compose up --build
 - Multi-service support with different log formats
 
 ---
-
-## Author Notes
-
-This is a clean starter project designed to showcase System Development Engineer skills:
-operational excellence, automation, production support, and coding in Java + scripting languages.
-
-Feel free to extend it heavily before pushing to your GitHub.
