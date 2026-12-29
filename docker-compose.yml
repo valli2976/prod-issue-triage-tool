@@ -1,0 +1,24 @@
+version: "3.8"
+
+services:
+  triage-tool:
+    build: .
+    container_name: prod-issue-triage
+    volumes:
+      - ./logs:/app/logs
+      - ./alerts:/app/alerts
+    environment:
+      - LOG_PATH=/app/logs/app.log
+      - ALERTS_DIR=/app/alerts
+    restart: unless-stopped
+
+  # Optional: generate sample logs for demo
+  log-generator:
+    image: bash:5
+    volumes:
+      - ./logs:/logs
+      - ./scripts:/scripts
+    command: ["bash", "/scripts/generate_sample_logs.sh", "/logs/app.log"]
+    depends_on:
+      - triage-tool
+    restart: unless-stopped

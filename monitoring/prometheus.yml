@@ -1,0 +1,10 @@
+# Example Prometheus scrape config
+# Point Prometheus at the host/port where you expose metrics later
+
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'prod-issue-triage'
+    static_configs:
+      - targets: ['localhost:8080']   # change when you add a real metrics endpoint
