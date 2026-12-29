@@ -41,7 +41,7 @@ Status   : OPEN
 
 ```
 prod-issue-triage-tool/
-├── src/main/java/com/amazon/ops/triage/
+├── src/main/java/com/valli/ops/triage/
 │   ├── TriageApplication.java          # Main entry
 │   ├── LogWatcher.java                 # Core log monitoring
 │   ├── IssueDetector.java              # Pattern matching & classification
@@ -76,7 +76,7 @@ prod-issue-triage-tool/
 
 ```bash
 # Build
-mvn clean package -DskipTests
+mvn clean test package
 
 # Run the Java watcher (watches logs/app.log by default)
 java -jar target/prod-issue-triage-tool-1.0.0.jar
@@ -147,3 +147,4 @@ docker-compose up --build
 - Multi-service support with different log formats
 
 ---
+
