@@ -19,8 +19,21 @@ A lightweight System Development / Ops tool that automatically watches applicati
 - **Issue Classifier**: Categorizes issues and assigns severity
 - **Alert Generator**: Creates structured JSON alerts + human-readable summary
 - **Remediation Scripts** (Python + Bash): Common fixes (restart service, clear cache, rotate logs, free disk space)
-- **Simple Dashboard metrics** (Prometheus-friendly endpoint) 
 - **Docker support** for easy local & server deployment
+- **Metrics snapshot**: prints lines processed, issues detected and alerts created
+
+
+## Sample Output
+
+Alert created after writing an OutOfMemory error to the log:
+
+```
+Category : OutOfMemory
+Message  : ERROR java.lang.OutOfMemoryError: Java heap space
+Action   : Increase heap size (-Xmx) or investigate memory leak.
+Consider running: scripts/restart_service.sh
+Status   : OPEN
+```
 
 ---
 
